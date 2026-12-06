@@ -62,7 +62,7 @@ RecipeBookApp/
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/aybukekilavuuzz/RecipeBook2
+git clone https://github.com/aybukekilavuuzz/RecipeBook_Last
 ```
 
 2. Navigate to the project directory:
